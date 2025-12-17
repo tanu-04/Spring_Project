@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <excludeFromCompile>
+      <directory url="file://$PROJECT_DIR$/Recruitment_1/src/main/resources/archetype-resources" includeSubdirectories="true" />
+    </excludeFromCompile>
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="MysqlSpringDemo" />
+        <module name="MysqlSpringDemo (1)" />
+        <module name="MysqlSpringDemo (3)" />
+        <module name="MysqlSpringDemo (2)" />
+        <module name="MysqlSpringDemo (4)" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="alltest" target="1.8" />
+      <module name="Recruitment_1" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="MysqlSpringDemo" options="-parameters" />
+      <module name="MysqlSpringDemo (1)" options="-parameters" />
+      <module name="MysqlSpringDemo (2)" options="-parameters" />
+      <module name="MysqlSpringDemo (3)" options="-parameters" />
+      <module name="MysqlSpringDemo (4)" options="-parameters" />
+    </option>
+  </component>
+</project>
